@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Cloth Store</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f9fafb; margin: 0; padding: 0; }
+    header, footer { max-width: 1200px; margin: auto; padding: 16px; display: flex; justify-content: space-between; align-items: center; }
+    h1 { font-size: 22px; font-weight: bold; }
+    .controls { display: flex; gap: 10px; align-items: center; }
+    .controls input, .controls select { padding: 6px; border: 1px solid #ccc; border-radius: 4px; }
+    .cart-box { background: #fff; border: 1px solid #ddd; padding: 6px 10px; border-radius: 4px; }
+
+    .container { max-width: 1200px; margin: auto; display: grid; grid-template-columns: 3fr 1fr; gap: 20px; padding: 16px; }
+    .products { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+    .product { background: #fff; padding: 12px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); display: flex; flex-direction: column; }
+    .product img { max-height: 180px; object-fit: contain; width: 100%; border-radius: 6px; }
+    .product h3 { margin: 8px 0 4px; font-size: 16px; }
+    .product p { margin: 0; color: #666; font-size: 14px; }
+    .price { font-weight: bold; margin-top: auto; }
+    .btn { background: #2563eb; color: white; border: none; padding: 6px 12px; border-radius: 4px; margin-top: 8px; cursor: default; }
+
+    .cart { background: #fff; padding: 16px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+    .cart-item { display: flex; gap: 10px; margin-bottom: 12px; }
+    .cart-item img { width: 50px; height: 50px; object-fit: cover; border-radius: 4px; }
+    .cart-total { font-weight: bold; border-top: 1px solid #ddd; padding-top: 10px; }
+    .checkout { width: 100%; padding: 10px; background: green; color: white; border: none; border-radius: 4px; margin-top: 10px; cursor: default; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Simple Cloth Store</h1>
+    <div class="controls">
+      <input type="text" placeholder="Tìm kiếm sản phẩm..." disabled>
+      <select disabled>
+        <option>Tất cả</option>
+        <option>T-Shirt</option>
+        <option>Hoodie</option>
+        <option>Jeans</option>
+      </select>
+      <div class="cart-box">Giỏ: <strong>2</strong></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Danh sách sản phẩm -->
+    <section class="products">
+      <div class="product">
+        <img src="https://uimaginestudios.com/wp-content/uploads/2020/06/custom-tshirt-1.jpg" alt="">
+        <h3>Basic White Tee</h3>
+        <p>T-Shirt</p>
+        <div class="price">199.000 đ</div>
+        <button class="btn">Thêm</button>
+      </div>
+      <div class="product">
+        <img src="https://images-na.ssl-images-amazon.com/images/I/61example.jpg" alt="">
+        <h3>Graphic Black Tee</h3>
+        <p>T-Shirt</p>
+        <div class="price">249.000 đ</div>
+        <button class="btn">Thêm</button>
+      </div>
+      <div class="product">
+        <img src="https://richardphotolab.com/wp-content/uploads/2022/01/mens-teal-film-canister-shirt.jpg" alt="">
+        <h3>Teal Casual Tee</h3>
+        <p>T-Shirt</p>
+        <div class="price">229.000 đ</div>
+        <button class="btn">Thêm</button>
+      </div>
+      <div class="product">
+        <img src="https://richardphotolab.com/wp-content/uploads/2022/01/unisex-grey-richard-logo-shirt.jpg" alt="">
+        <h3>Grey Logo Tee</h3>
+        <p>T-Shirt</p>
+        <div class="price">179.000 đ</div>
+        <button class="btn">Thêm</button>
+      </div>
+    </section>
+
+    <!-- Giỏ hàng -->
+    <aside class="cart">
+      <h2>Giỏ hàng</h2>
+      <div class="cart-item">
+        <img src="https://uimaginestudios.com/wp-content/uploads/2020/06/custom-tshirt-1.jpg" alt="">
+        <div>
+          <div>Basic White Tee</div>
+          <div>1 x 199.000 đ</div>
+        </div>
+      </div>
+      <div class="cart-item">
+        <img src="https://images-na.ssl-images-amazon.com/images/I/61example.jpg" alt="">
+        <div>
+          <div>Graphic Black Tee</div>
+          <div>1 x 249.000 đ</div>
+        </div>
+      </div>
+      <div class="cart-total">Tổng: 448.000 đ</div>
+      <button class="checkout">Thanh toán</button>
+    </aside>
+  </main>
+
+  <footer>
+    <p>© Simple Cloth Store - Mẫu demo</p>
+  </footer>
+</body>
+</html>
